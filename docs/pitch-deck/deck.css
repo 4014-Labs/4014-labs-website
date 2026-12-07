@@ -108,6 +108,20 @@
 .paradigm-copy .old-paradigm{font-size:30px;line-height:1.4;letter-spacing:-.025em}
 @media screen and (max-width:900px){.paradigm-copy .old-paradigm{font-size:22px}}
 
+/* Handoff slide */
+.handoff{justify-content:center;align-items:center;text-align:center;background:radial-gradient(ellipse at 50% 50%,#ff5a1f0a,transparent 55%)}
+.handoff h2{font-size:72px;line-height:1.15;letter-spacing:-.045em;max-width:1000px;margin:0 0 32px}
+.handoff-subline{font:400 32px/1.5 Inter,Arial,sans-serif;color:var(--muted);margin:0}
+@media screen and (max-width:900px){.handoff h2{font-size:40px}}
+
+/* Math workflows slide */
+.math-slide{text-align:center;padding:60px 80px;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 50% 20%,#ff5a1f08,transparent 50%)}
+.math-slide h2{font-size:44px;line-height:1.3;letter-spacing:-.04em;max-width:1150px;margin:0 auto 48px}
+.math-equation{margin:0 auto 48px}
+.math-equation img{max-width:900px;height:auto}
+.math-or{font:500 44px/1.3 'Space Grotesk',Arial,sans-serif;letter-spacing:-.035em;margin:0 auto}
+@media screen and (max-width:900px){.math-slide{padding:40px 20px}.math-slide h2{font-size:28px;margin-bottom:32px}.math-equation img{max-width:100%}.math-or{font-size:28px}}
+
 /* Workflow slides */
 .workflow-slide{padding:52px 80px 48px;background:radial-gradient(ellipse at 70% 30%,#ff5a1f06,transparent 45%)}
 .workflow-slide h2{font-size:40px;letter-spacing:-.035em;margin:40px auto 24px;text-align:center;max-width:1200px}
@@ -146,10 +160,46 @@
 .traction-video img{height:420px;width:auto;object-fit:contain;border-radius:10px;border:1px solid #ffffff20;margin-left:-50px}
 @media screen and (max-width:900px){.traction-grid{grid-template-columns:1fr;gap:24px}.traction-caption{font-size:20px}.traction-chats{flex-direction:column}.traction-chats img{max-height:200px}}
 
+/* Timeline slide */
+.timeline{padding:60px 80px}
+.timeline h2{font-size:52px;letter-spacing:-.04em;margin:40px 0 48px}
+.timeline-items{display:flex;flex-direction:column;gap:16px;width:100%}
+.timeline-item{display:flex;align-items:flex-start;gap:28px;padding:18px 28px;border:1px solid #ffffff20;border-radius:12px;background:#131315}
+.timeline-content{display:flex;flex-direction:column;gap:6px;flex:1}
+.timeline-title{font:500 26px/1.4 'Space Grotesk',Arial,sans-serif;letter-spacing:-.02em;margin:0}
+.timeline-desc{font:400 18px/1.5 Inter,Arial,sans-serif;color:var(--muted);margin:0}
+.timeline-status{font:600 11px/1 'Space Grotesk',Arial,sans-serif;letter-spacing:.5px;text-transform:uppercase;padding:10px 0;width:160px;text-align:center;border-radius:6px;flex-shrink:0}
+.timeline-item.done .timeline-status{background:#22c55e18;color:#22c55e;border:1px solid #22c55e40}
+.timeline-item.demo .timeline-status{background:#ff5a1f18;color:var(--orange);border:1px solid #ff5a1f40}
+.timeline-item.soon .timeline-status{background:#3b82f618;color:#60a5fa;border:1px solid #3b82f640}
+.timeline-item.later .timeline-status{background:#ffffff08;color:var(--muted);border:1px solid #ffffff20}
+@media screen and (max-width:900px){.timeline{padding:40px 20px}.timeline h2{font-size:36px;margin:30px 0 32px}.timeline-item{flex-direction:column;align-items:flex-start;gap:12px;padding:16px 20px}.timeline-status{width:auto;padding:8px 14px}.timeline-title{font-size:20px}.timeline-desc{font-size:15px}}
+
+/* Node diagram slide */
+.node-diagram{padding:40px 60px;justify-content:center;align-items:center}
+.node-diagram-content{display:flex;justify-content:center;align-items:center;flex:1;width:100%;height:100%}
+.node-diagram-content img{max-width:100%;max-height:100%;object-fit:contain}
+@media screen and (max-width:900px){.node-diagram{padding:28px 20px}}
+
 /* Business model slide */
 #business{text-align:center;padding:60px 80px;background:radial-gradient(ellipse at 50% 90%,#ff5a1f08,transparent 50%)}
-#business h2{font-size:64px;letter-spacing:-.045em;margin:60px 0 20px}
+#business h2{font-size:64px;letter-spacing:-.045em;margin:60px auto 20px;text-align:center}
 .business-subtitle{font:400 28px/1.5 Inter,Arial,sans-serif;letter-spacing:-.015em;color:#a8a49d;margin:0 auto 48px}
 #business .cards{max-width:900px;margin:0 auto 32px}
 .business-extra{font:400 20px/1.5 Inter,Arial,sans-serif;letter-spacing:-.01em;color:var(--muted);margin:0 auto}
-@media screen and (max-width:900px){#business{padding:40px 20px}#business h2{font-size:40px;margin:40px 0 16px}.business-subtitle{font-size:22px;margin-bottom:32px}.business-extra{font-size:18px}}
+.business-moat{font:500 32px/1.4 'Space Grotesk',Arial,sans-serif;letter-spacing:-.025em;margin:32px auto 0}
+@media screen and (max-width:900px){#business{padding:40px 20px}#business h2{font-size:40px;margin:40px 0 16px}.business-subtitle{font-size:22px;margin-bottom:32px}.business-extra{font-size:18px}.business-moat{font-size:24px;margin-top:24px}}
+
+/* Team slide */
+.team{text-align:center;padding:60px 80px;display:flex;align-items:center;justify-content:center}
+.team-grid{display:grid;grid-template-columns:1fr 1fr;gap:120px}
+.team-member{text-align:left;display:flex;gap:32px;align-items:flex-start}
+.team-photo{width:280px;height:280px;border-radius:16px;overflow:hidden;flex-shrink:0;border:1px solid #ffffff20}
+.team-photo img{width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.team-member:last-child .team-photo img{transform:scale(1.3);transform-origin:center 27%}
+.team-info{display:flex;flex-direction:column;justify-content:flex-start;padding-top:16px}
+.team-member li{white-space:nowrap}
+.team-member h3{font:600 32px/1.3 'Space Grotesk',Arial,sans-serif;letter-spacing:-.02em;margin:0 0 20px}
+.team-member ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+.team-member li{font:400 20px/1.5 Inter,Arial,sans-serif;color:var(--muted)}
+@media screen and (max-width:900px){.team{padding:40px 20px}.team-grid{grid-template-columns:1fr;gap:40px}.team-member{flex-direction:column;gap:20px}.team-photo{width:160px;height:160px}.team-info{min-height:auto}.team-member h3{font-size:24px}.team-member li{font-size:16px}}
