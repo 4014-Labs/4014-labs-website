@@ -1,19 +1,211 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#fbfcff" />
-    <meta
-      name="description"
-      content="4014 Labs — code sandbox for fitness, video editing, and image editing."
-    />
-    <link rel="icon" href="/favicon.ico" />
-    <title>Deck</title>
-    <script type="module" crossorigin src="/assets/deck-BnO5TKXl.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/deck-BruEchWF.css">
-  </head>
-  <body>
-    <div id="deck-root"></div>
-  </body>
-</html>
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0b0b0c">
+  <title>Idea — Investor deck · Draft</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Dots&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="deck.css">
+</head>
+<body>
+<nav class="controls" aria-label="Presentation controls"><a href="#cover" class="brand"><img src="assets/logo.svg" alt="">Idea</a><span>Investor deck · Working draft</span><a href="idea-investor-deck-draft.pdf" download>Download PDF</a><button type="button" id="print">Print / PDF</button></nav>
+<main>
+<section class="slide cover" id="cover" aria-labelledby="title">
+  <div class="company-cover">
+    <img class="company-logo" src="assets/4014labs-logo.svg" alt="">
+    <h1 id="title">4014 Labs</h1>
+    <p class="company-subtitle">Bringing generalized video capabilities to AI agents.</p>
+  </div>
+</section>
+<section class="slide paradigm" id="paradigm" aria-label="Tools for AI as the user">
+  <div class="meta"><span></span><span>02 / 15</span></div>
+  <div class="paradigm-copy">
+    <p>Everyone is building for the wrong user.<br>They are starting with human use cases.</p>
+    <h2>Solve problems for AI agents.<br>They solve human problems <em>through code.</em></h2>
+  </div>
+</section>
+<section class="slide" id="thesis" aria-labelledby="thesis-title">
+  <div class="meta">PROBLEM <span>03 / 15</span></div>
+  <h2 id="thesis-title">AI doesn’t <em>think</em> like humans.</h2>
+  <div class="thesis-argument">
+    <p class="human-perspective">Humans choose apps for specific tasks. Build for human use cases, and you box AI into your assumptions.</p>
+    <p class="ai-perspective">With the right core primitives, agents emergently create possibilities <em>the developers never anticipated.</em></p>
+  </div>
+</section>
+<section class="slide market-opportunity" id="market" aria-labelledby="market-title">
+  <div class="meta">MARKET OPPORTUNITY <span>04 / 15</span></div>
+  <h2 id="market-title">Most people's idea of video editing is <em>1,000× too small.</em></h2>
+  <p class="market-reframe">It's not just creative tools.</p>
+  <p class="market-claim"><em>99%</em> of AI-written code will be for video.</p>
+  <p class="market-definition">Any information you can think of can be encoded as video.<br>Video is the efficient transmission of <em>information</em> across time and space.</p>
+  <div class="market-examples">
+    <p>Tracking and analyzing movement in sports. Letting agents coordinate to build better recommendation algorithms. Industrial measurements. Visual communication between agents.</p>
+  </div>
+  <p class="market-bridge">AI is smart enough to understand this, yet even the smartest models can’t act on it.</p>
+</section>
+<section class="slide intelligence-bottleneck" id="problem" aria-labelledby="bottleneck-title">
+  <div class="meta">THE EXECUTION BOTTLENECK <span>05 / 15</span></div>
+  <h2 id="bottleneck-title">AI cannot <em>act</em> on the vast majority<br>of what it already knows.</h2>
+  <p class="bottleneck-body">Models will only get smarter. But their ability to act will remain bottlenecked by the tools and execution environments available to them.</p>
+  <p class="bottleneck-close">Better models need better tools<br><em>they can interact with.</em></p>
+  
+</section>
+<section class="slide why-not-diffusion" id="why-not-diffusion" aria-labelledby="diffusion-title">
+  <div class="meta">WHY NOT DIFFUSION <span>06 / 15</span></div>
+  <h2 id="diffusion-title">Diffusion models do not <em>scale</em><br>with intelligence.</h2>
+  <div class="diffusion-argument">
+    <p class="code-advantage">A diffusion model's starting noise has no predefined <em>semantic meaning.</em></p>
+    <p class="code-advantage">You can precisely move the camera position, raytrace the lighting, simulate physics, and iterate until you get everything perfect in a <em>coded video.</em></p>
+    <p class="diffusion-problem">Diffusion models can only guess pixels. They cannot use code as input.</p>
+    <p class="code-advantage">As LLMs get smarter, diffusion models give them <em>nothing</em> more to work with.</p>
+    <p class="code-scales">Code <em>scales</em> with intelligence.</p>
+  </div>
+</section>
+<section class="slide sandbox-reveal" id="sandbox-reveal" aria-label="AI only needs one thing">
+  <div class="meta"><span></span><span>07 / 15</span></div>
+  <div>
+    <p>AI only needs <em>one thing:</em></p>
+    <h2>A code execution sandbox with <em>generalized video capabilities.</em></h2>
+  </div>
+</section>
+<section class="slide product-reveal" id="product">
+  <div class="meta">OUR FIRST PRODUCT <span>08 / 15</span></div>
+  <h2>Only by solving the hard problems for agents<br>can you bring AI to <em>mass consumers.</em></h2>
+  <p class="product-built"><img class="idea-logo-inline" src="assets/logo.svg" alt=""> We built <a href="https://67idea.com" target="_blank" rel="noopener"><em>Idea.</em></a></p>
+  <p class="product-value">Nontechnical users can setup with <em>one click</em> and start creating videos within one minute on <em>any device</em>.</p>
+  <p class="product-moat">We are the first and only company to provide AI agents with<br>near-instant cold starts for video rendering on remote GPUs.</p>
+</section>
+<section class="slide traction" id="traction">
+  <div class="meta">TRACTION <span>09 / 15</span></div>
+  <h2>Nontechnical customers <em>love us.</em></h2>
+  <div class="traction-grid">
+    <div class="traction-left">
+      <p class="traction-caption">A video marketer begged us to sign him up<br>before we were even ready to launch.</p>
+      <div class="traction-chats">
+        <img src="assets/testimonial-1.png" alt="User feedback">
+        <img src="assets/testimonial-2.png" alt="User feedback">
+      </div>
+    </div>
+    <div class="traction-right">
+      <p class="traction-caption">3 days later, one of the first videos he created through us hit <em>over 1 million views</em> on a fresh IG account.</p>
+      <div class="traction-video">
+        <img src="assets/viral-video.jpg" alt="Viral video with 34.7K likes">
+      </div>
+    </div>
+  </div>
+</section>
+<section class="slide handoff" id="handoff">
+  <div class="meta"><span></span><span>10 / 15</span></div>
+  <h2>Superintelligence is really good at <em>math.</em></h2>
+  <p class="handoff-subline">We enable AI to apply the full extent of their knowledge.</p>
+</section>
+<section class="slide math-slide" id="math-workflows" aria-labelledby="math-title">
+  <div class="meta">WHAT WE MAKE POSSIBLE <span>11 / 15</span></div>
+  <h2 id="math-title">By expressing video edits as GPU-accelerated math equations, your agent can collapse long-running workflows into <em>a single step.</em></h2>
+  <div class="math-equation">
+    <img src="assets/causality-equation.png" alt="Causality constraint equation">
+  </div>
+  <p class="math-or">Or… your agent can unlock <em>new workflows.</em></p>
+</section>
+<section class="slide node-diagram" id="collapse-workflow">
+  <div class="meta"><span></span><span>12 / 15</span></div>
+  <div class="node-diagram-content">
+    <img src="assets/workflow-collapse.png" alt="Barbell tracking: 140 steps without our tool vs 17 steps with our tool">
+  </div>
+</section>
+<section class="slide timeline" id="timeline">
+  <div class="meta">TIMELINE <span>13 / 15</span></div>
+  <h2>Where we are and <em>where we're going.</em></h2>
+  <div class="timeline-items">
+    <div class="timeline-item done">
+      <span class="timeline-status">Done</span>
+      <div class="timeline-content">
+        <p class="timeline-title">Python SDK</p>
+        <p class="timeline-desc">Usable with Codex, Claude Code, or any other agent with our secret key.</p>
+      </div>
+    </div>
+    <div class="timeline-item done">
+      <span class="timeline-status">Done</span>
+      <div class="timeline-content">
+        <p class="timeline-title">MCP</p>
+        <p class="timeline-desc">Connect Idea to Claude chat in one click. No Claude Code or GitHub setup necessary.</p>
+      </div>
+    </div>
+    <div class="timeline-item demo">
+      <span class="timeline-status">Beta complete today</span>
+      <div class="timeline-content">
+        <p class="timeline-title">Mobile app</p>
+        <p class="timeline-desc">One tab like TikTok, another like Claude Code. Users may inspect the code of videos to remix them. They may also use their agents to customize their recommendation algorithms.</p>
+      </div>
+    </div>
+    <div class="timeline-item soon">
+      <span class="timeline-status">Soon</span>
+      <div class="timeline-content">
+        <p class="timeline-title">Expand to fitness and lifestyle</p>
+        <p class="timeline-desc">Simulate detailed, precise physics of sports plays and gym exercises.</p>
+      </div>
+    </div>
+    <div class="timeline-item later">
+      <span class="timeline-status">Much later</span>
+      <div class="timeline-content">
+        <p class="timeline-title">Expand to robotics, construction, life sciences, materials sciences</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="slide" id="business">
+  <div class="meta">BUSINESS MODEL <span>14 / 15</span></div>
+  <h2>Creators pay for <em>GPU time.</em> Viewers watch for free.</h2>
+  <div class="cards prices">
+    <article>
+      <h3>Basic</h3>
+      <strong>$15<small>/ month</small></strong>
+      <p>2,250 weekly credits<br>1 concurrent job</p>
+    </article>
+    <article class="accent">
+      <h3>Pro</h3>
+      <strong>$50<small>/ month</small></strong>
+      <p>8,250 weekly credits<br>2 concurrent jobs</p>
+    </article>
+    <article>
+      <h3>Studio</h3>
+      <strong>$200<small>/ month</small></strong>
+      <p>35,000 weekly credits<br>4 concurrent jobs</p>
+    </article>
+  </div>
+  <p class="business-extra">Additional usage: 600 credits per dollar, from $6.</p>
+  <p class="business-moat">Our infrastructure lets us charge up to <em>50× our cost</em> per video<br>and still be <em>an order of magnitude cheaper</em> than diffusion models.</p>
+</section>
+<section class="slide team" id="team">
+  <div class="meta">TEAM <span>15 / 15</span></div>
+  <div class="team-grid">
+    <div class="team-member">
+      <div class="team-photo"><img src="assets/blake.jpg" alt="Blake Whitmer"></div>
+      <div class="team-info">
+        <h3>Blake Whitmer</h3>
+        <ul>
+          <li>Philosophy and Math at Dartmouth</li>
+          <li>Dartmouth Apologia Managing Editor</li>
+          <li>ETN 100 Top Voice in Tech</li>
+          <li>Dartmouth Powerlifting Team</li>
+        </ul>
+      </div>
+    </div>
+    <div class="team-member">
+      <div class="team-photo"><img src="assets/paul.jpg" alt="Paul Fan"></div>
+      <div class="team-info">
+        <h3>Paul Fan</h3>
+        <ul>
+          <li>Math and Economics at MIT</li>
+          <li>Previously funded by 1517 Fund</li>
+          <li>Early investor in Roam Research</li>
+          <li>MIT Powerlifting Team</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<script src="deck.js"></script>
+</body></html>
