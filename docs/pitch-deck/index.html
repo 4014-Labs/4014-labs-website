@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0b0b0c">
+  <title>Idea — Investor deck · Draft</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Dots&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="deck.css">
+</head>
+<body>
+<nav class="controls" aria-label="Presentation controls"><a href="#cover" class="brand"><img src="assets/logo.svg" alt="">Idea</a><span>Investor deck · Working draft</span><button type="button" id="print">Print / PDF</button></nav>
+<main>
+<section class="slide cover" id="cover" aria-labelledby="title">
+  <div class="company-cover">
+    <img class="company-logo" src="assets/4014labs-logo.svg" alt="">
+    <h1 id="title">4014 Labs</h1>
+    <p class="company-subtitle">Bringing generalized video capabilities to AI agents.</p>
+  </div>
+</section>
+<section class="slide paradigm" id="paradigm" aria-label="Tools for AI as the user">
+  <div class="meta"><span></span><span>02 / 12</span></div>
+  <div class="paradigm-copy">
+    <p>Everyone is building for the wrong user.<br>They are starting with human use cases.</p>
+    <h2>Solve problems for AI agents.<br>They solve human problems <em>through code.</em></h2>
+  </div>
+</section>
+<section class="slide" id="thesis" aria-labelledby="thesis-title">
+  <div class="meta">PROBLEM <span>03 / 12</span></div>
+  <h2 id="thesis-title">AI doesn’t <em>think</em> like humans.</h2>
+  <div class="thesis-argument">
+    <p class="human-perspective">Humans choose apps for specific tasks. Build for human use cases, and you box AI into your assumptions.</p>
+    <p class="ai-perspective">With the right core primitives, agents emergently create possibilities <em>the developers never anticipated.</em></p>
+  </div>
+</section>
+<section class="slide market-opportunity" id="market" aria-labelledby="market-title">
+  <div class="meta">MARKET OPPORTUNITY <span>04 / 12</span></div>
+  <h2 id="market-title">Most people's idea of video editing is <em>1,000× too small.</em></h2>
+  <p class="market-reframe">It's not just creative tools.</p>
+  <p class="market-claim"><em>99%</em> of AI-written code will be for video.</p>
+  <p class="market-definition">Any information you can think of can be encoded as video.<br>Video is the efficient transmission of <em>information</em> across time and space.</p>
+  <div class="market-examples">
+    <p>Tracking and analyzing movement in sports. Letting agents coordinate to build better recommendation algorithms. Industrial measurements. Visual communication between agents.</p>
+  </div>
+  <p class="market-bridge">AI is smart enough to understand this, yet even the smartest models can’t act on it.</p>
+</section>
+<section class="slide intelligence-bottleneck" id="problem" aria-labelledby="bottleneck-title">
+  <div class="meta">THE EXECUTION BOTTLENECK <span>05 / 12</span></div>
+  <h2 id="bottleneck-title">AI cannot <em>act</em> on the vast majority<br>of what it already knows.</h2>
+  <p class="bottleneck-body">Models will only get smarter. But their ability to act will remain bottlenecked by the tools and execution environments available to them.</p>
+  <p class="bottleneck-close">Better models need better tools<br><em>they can interact with.</em></p>
+  
+</section>
+<section class="slide why-not-diffusion" id="why-not-diffusion" aria-labelledby="diffusion-title">
+  <div class="meta">WHY NOT DIFFUSION <span>06 / 12</span></div>
+  <h2 id="diffusion-title">Diffusion models do not <em>scale</em><br>with intelligence.</h2>
+  <div class="diffusion-argument">
+    <p class="code-advantage">A diffusion model's starting noise has no predefined <em>semantic meaning.</em></p>
+    <p class="code-advantage">You can precisely move the camera position, raytrace the lighting, simulate physics, and iterate until you get everything perfect in a <em>coded video.</em></p>
+    <p class="diffusion-problem">Diffusion models can only guess pixels. They cannot use code as input.<br>We are also <em>100x</em> cheaper than diffusion models.</p>
+    <p class="code-advantage">As LLMs get smarter, diffusion models give them <em>nothing</em> more to work with.</p>
+    <p class="code-scales">Code <em>scales</em> with intelligence.</p>
+  </div>
+</section>
+<section class="slide sandbox-reveal" id="sandbox-reveal" aria-label="AI only needs one thing">
+  <div class="meta"><span></span><span>07 / 12</span></div>
+  <div>
+    <p>AI only needs <em>one thing:</em></p>
+    <h2>A code execution sandbox with <em>generalized video capabilities.</em></h2>
+  </div>
+</section>
+<section class="slide product-reveal" id="product">
+  <div class="meta">OUR FIRST PRODUCT <span>08 / 12</span></div>
+  <h2>Only by solving the hard problems for agents<br>can you bring AI to <em>mass consumers.</em></h2>
+  <p class="product-built"><img class="idea-logo-inline" src="assets/logo.svg" alt=""> We built <a href="https://67idea.com" target="_blank" rel="noopener"><em>Idea.</em></a></p>
+  <p class="product-value">Nontechnical users can setup with one click and start creating videos within one minute on any device.</p>
+  <p class="product-moat">We are the first and only company that could provide<br>near-instant cold start video rendering on remote GPUs.</p>
+</section>
+<section class="slide workflow-slide" id="lift-workflow">
+  <div class="meta">PRECISION ANALYSIS <span>09 / 12</span></div>
+  <h2>Agents chain primitives <em>you provide.</em></h2>
+  <div class="workflow-loop">
+    <div class="workflow-step">Rotoscope<br>lifter</div>
+    <span class="workflow-arrow">→</span>
+    <div class="workflow-step">Track barbell<br>+ estimate depth</div>
+    <span class="workflow-arrow">→</span>
+    <div class="workflow-step">Detect<br>bar drift</div>
+    <span class="workflow-arrow">→</span>
+    <div class="workflow-step">Export<br>for review</div>
+  </div>
+  <div class="workflow-details">
+    <p>Real measurements from real frames—not guesses from an LLM's training data.</p>
+    <p class="workflow-contrast">The agent combines primitives in ways <em>we didn't anticipate.</em></p>
+  </div>
+</section>
+<section class="slide workflow-slide workflow-detailed" id="viral-workflow">
+  <div class="meta">WHAT WE MAKE POSSIBLE <span>10 / 12</span></div>
+  <h2>Creative tools are a small, crowded market.</h2>
+  <p class="workflow-intro">The real potential of video editing is facilitating superintelligence to apply the greatest range of its <em>mathematical knowledge.</em> Without access to the right tools, LLMs default to giving basic advice.</p>
+  <div class="workflow-steps">
+    <div class="workflow-card">
+      <h3>Agent analyzes reference videos</h3>
+      <p>GPU-accelerated embeddings extract dozens of parameters frame-by-frame: novelty, camera angles, semantic meaning, color, motion, etc.</p>
+    </div>
+    <span class="workflow-arrow">→</span>
+    <div class="workflow-card">
+      <h3>Agent forms hypothesis and writes code</h3>
+      <p>Using the precise data, agent writes code for physics simulations and video rendering.</p>
+    </div>
+    <span class="workflow-arrow">→</span>
+    <div class="workflow-card">
+      <h3>Agent sends code to our servers to render</h3>
+      <p>We provide the near-instant cold start GPU execution that agents will crave more and more as they get smarter.</p>
+    </div>
+    <span class="workflow-arrow">→</span>
+    <div class="workflow-card">
+      <h3>Agent predicts virality</h3>
+      <p>Using embeddings, check if your video's parameters match the references.</p>
+    </div>
+  </div>
+  <div class="workflow-loop-back">
+    <svg class="loop-arrow-svg" viewBox="0 -30 1000 65" preserveAspectRatio="none">
+      <defs>
+        <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+          <polygon points="0 0, 10 3.5, 0 7" fill="#ff5a1f"/>
+        </marker>
+      </defs>
+      <path d="M 980 -20 L 980 25 L 20 25 L 20 -10" stroke="#ff5a1f" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+    </svg>
+    <p class="loop-caption">Iterate on multiple hypotheses for different channels and create hundreds of videos in the exact styles you want autonomously.</p>
+  </div>
+  <p class="workflow-moat">Headless agent swarms require access to remote GPUs, on-demand with near-instant cold start, or they time out.<br><em>Only we can do this.</em> This is what we mean by solving problems for AI agents.</p>
+</section>
+<section class="slide traction" id="traction">
+  <div class="meta">TRACTION <span>11 / 12</span></div>
+  <h2>Nontechnical customers <em>love us.</em></h2>
+  <div class="traction-grid">
+    <div class="traction-left">
+      <p class="traction-caption">A video marketer begged me to sign him up<br>before we were even ready to launch.</p>
+      <div class="traction-chats">
+        <img src="assets/testimonial-1.png" alt="User feedback">
+        <img src="assets/testimonial-2.png" alt="User feedback">
+      </div>
+    </div>
+    <div class="traction-right">
+      <p class="traction-caption">3 days later, one of the first videos he created through us hit <em>over 1 million views</em> on a fresh IG account.</p>
+      <div class="traction-video">
+        <img src="assets/viral-video.jpg" alt="Viral video with 34.7K likes">
+      </div>
+    </div>
+  </div>
+</section>
+<section class="slide" id="business">
+  <div class="meta">BUSINESS MODEL <span>12 / 12</span></div>
+  <h2>Creators pay for <em>execution.</em></h2>
+  <p class="business-subtitle">Viewers watch free. Creators pay to make.</p>
+  <div class="cards prices">
+    <article>
+      <h3>Basic</h3>
+      <strong>$15<small>/ month</small></strong>
+      <p>2,250 weekly credits<br>1 concurrent job</p>
+    </article>
+    <article class="accent">
+      <h3>Pro</h3>
+      <strong>$50<small>/ month</small></strong>
+      <p>8,250 weekly credits<br>2 concurrent jobs</p>
+    </article>
+    <article>
+      <h3>Studio</h3>
+      <strong>$200<small>/ month</small></strong>
+      <p>35,000 weekly credits<br>4 concurrent jobs</p>
+    </article>
+  </div>
+  <p class="business-extra">Additional usage: 600 credits per dollar, from $6.</p>
+</section>
+
+<section class="slide" id="benchmarks"><div class="meta">RECORDED PERFORMANCE <span>A5</span></div><h2>Less time between<br>an idea and <em>a result.</em></h2><div class="two metrics"><article><strong>4.16×</strong><h3>Faster video turnaround</h3><div class="bar"><i style="width:24%"></i></div><p><b>Idea: 67.215 s</b><br>Blender on Modal: 279.474 s</p><small>20-second video · 1080p · 600 frames<br>2.1-million-polygon scene</small></article><article><strong>4.97×</strong><h3>Faster first output</h3><div class="bar"><i style="width:20%"></i></div><p><b>Idea: 4.360 s</b><br>Blender on Modal: 21.651 s</p><small>First contact to a 256×256<br>single-frame MP4</small></article></div><p class="evidence-note">Historical internal tests, September 2026. Different renderers and hardware (Idea P4; Modal L4). Workflow comparisons, not universal speed or equal-quality guarantees.</p></section>
+</main>
+<script src="deck.js"></script>
+</body></html>
